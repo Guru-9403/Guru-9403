@@ -15,18 +15,6 @@
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/im__guru__12/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/guruprasath-k-a275442a4/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jdguru7777@gmail.com) 
 
-
-## <h2>Live Projects</h2>
-
-## 1.cake shop - https://yaracakes3.netlify.app/
-## 2.FLAMES app - https://flameswithfun.netlify.app/
-## 3.TaskManager - https://taskmanager9403.netlify.app/
-## 4.Carparking management system -https://evacantparking.netlify.app/
-## 5.web games - https://spacexsurvivor.netlify.app/
-## 6.Ai Resume Builder -https://airesumebuilder9403.netlify.app/
-
-
-
 # 💻 Tech Stack:
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
